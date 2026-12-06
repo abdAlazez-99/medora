@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Medora - Cardiology Website Template Free</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@800&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand d-flex align-items-center ms-4 ms-lg-0">
+            <span class="btn-square bg-primary text-white"><i class="fa-solid fa-heart-pulse"></i></span>
+            <h4 class="ms-3 mb-0">Medora</h4>
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Services</a>
+                <a href="department.html" class="nav-item nav-link">Departments</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="blog.html" class="dropdown-item">Blog</a>
+                        <a href="doctor.html" class="dropdown-item">Doctors</a>
+                        <a href="feature.html" class="dropdown-item">Features</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonials</a>
+                        <a href="404.html" class="dropdown-item">404 Page</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="appointment.html" class="btn btn-primary d-none d-lg-block">Appointment</a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 wow fadeIn" data-wow-delay="0.2s">
+        <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="img/carousel-1.jpg" alt="Image">
+                    <div class="carousel-caption d-flex align-items-center">
+                        <div class="container">
+                            <div class="row justify-content-start">
+                                <div class="col-lg-7 col-xl-6">
+                                    <span class="d-inline-block rounded py-2 px-3 mb-3">Trusted Healthcare Center</span>
+                                    <h1 class="display-1 mb-4 text-white animated slideInDown">Better Care.<br>Better Living.</h1>
+                                    <p class="text-white mb-5 animated slideInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="" class="btn btn-primary">Book an Appointment <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                                        <a href="" class="btn btn-light">Explore Services</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/carousel-2.jpg" alt="Image">
+                    <div class="carousel-caption d-flex align-items-center">
+                        <div class="container">
+                            <div class="row justify-content-start">
+                                <div class="col-lg-7 col-xl-6">
+                                    <span class="d-inline-block rounded py-2 px-3 mb-3">Trusted Healthcare Center</span>
+                                    <h1 class="display-1 mb-4 text-white animated slideInDown">Better Care.<br>Better Living.</h1>
+                                    <p class="text-white mb-5 animated slideInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="" class="btn btn-primary">Book an Appointment <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                                        <a href="" class="btn btn-light">Explore Services</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/carousel-3.jpg" alt="Image">
+                    <div class="carousel-caption d-flex align-items-center">
+                        <div class="container">
+                            <div class="row justify-content-start">
+                                <div class="col-lg-7 col-xl-6">
+                                    <span class="d-inline-block rounded py-2 px-3 mb-3">Trusted Healthcare Center</span>
+                                    <h1 class="display-1 mb-4 text-white animated slideInDown">Better Care.<br>Better Living.</h1>
+                                    <p class="text-white mb-5 animated slideInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="" class="btn btn-primary">Book an Appointment <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                                        <a href="" class="btn btn-light">Explore Services</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#header-carousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- Trust Strip Start -->
+    <div class="container-fluid border-bottom py-4">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-6 col-lg-3 d-flex align-items-center wow fadeIn" data-wow-delay="0.2s">
+                    <span class="btn-lg-square bg-primary text-white"><i class="fa-solid fa-user-doctor"></i></span>
+                    <div class="ms-3">
+                        <p class="text-uppercase mb-2">Experienced</p>
+                        <h6 class="mb-0">Specialists</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 d-flex align-items-center wow fadeIn" data-wow-delay="0.3s">
+                    <span class="btn-lg-square bg-primary text-white"><i class="fa-solid fa-shield-heart"></i></span>
+                    <div class="ms-3">
+                        <p class="text-uppercase mb-2">Patient</p>
+                        <h6 class="mb-0">First Care</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 d-flex align-items-center wow fadeIn" data-wow-delay="0.4s">
+                    <span class="btn-lg-square bg-primary text-white"><i class="fa-solid fa-clock"></i></span>
+                    <div class="ms-3">
+                        <p class="text-uppercase mb-2">Flexible</p>
+                        <h6 class="mb-0">Appointments</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 d-flex align-items-center wow fadeIn" data-wow-delay="0.5s">
+                    <span class="btn-lg-square bg-primary text-white"><i class="fa-solid fa-headset"></i></span>
+                    <div class="ms-3">
+                        <p class="text-uppercase mb-2">Ongoing</p>
+                        <h6 class="mb-0">Support</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Trust Strip End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="position-relative wow fadeIn" data-wow-delay="0.2s">
+                        <img class="img-fluid rounded w-100" src="img/about.jpg" alt="">
+                        <div class="position-absolute end-0 bottom-0 rounded bg-primary text-center text-white p-4 mb-4 me-n3">
+                            <h1 class="text-white">15+</h1>
+                            <span>Years of trusted care</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.4s">
+                    <p class="section-label">About Medora</p>
+                    <h1 class="display-5 mb-4">Professional care built around real people.</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit. Sed dignissim tortor quis diam commodo tempor.</p>
+
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Nunc aliquam mauris id diam hendrerit</li>
+                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Sed consectetur mollis sodales</li>
+                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Lorem ipsum dolor sit amet adipiscing elit</li>
+                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Sed dignissim tortor quis diam commodo tempor</li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-primary">Talk to Our Care Team</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <p class="section-label">Our Services</p>
+                <h2 class="display-5 mb-3">Complete care for every stage of life.</h2>
+                <p class="text-muted mx-auto mb-0" style="max-width: 680px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-stethoscope fa-2x"></i>
+                        </div>
+                        <h5>Primary Care</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-heart-pulse fa-2x"></i>
+                        </div>
+                        <h5>Cardiology</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-brain fa-2x"></i>
+                        </div>
+                        <h5>Neurology</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-person-running fa-2x"></i>
+                        </div>
+                        <h5>Physical Therapy</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-apple-whole fa-2x"></i>
+                        </div>
+                        <h5>Nutrition & Wellness</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="service-item bg-white border rounded">
+                        <div class="btn-square rounded text-primary mb-4">
+                            <i class="fa-solid fa-vial-circle-check fa-2x"></i>
+                        </div>
+                        <h5>Diagnostics</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                        <a href="#" class="fw-bold text-primary">Book a visit <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Department Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row align-items-end mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <div class="col-lg-7">
+                    <p class="section-label">Departments</p>
+                    <h2 class="display-5 mb-3">Expertise connected across one care team.</h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="text-muted mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.2s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-heart fa-2x text-primary mb-4"></i>
+                        <h5>Cardiology</h5>
+                        <span>Heart & vascular care</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-brain fa-2x text-primary mb-4"></i>
+                        <h5>Neurology</h5>
+                        <span>Brain & nerve health</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-bone fa-2x text-primary mb-4"></i>
+                        <h5>Orthopedics</h5>
+                        <span>Bones & mobility</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-lungs fa-2x text-primary mb-4"></i>
+                        <h5>Pulmonology</h5>
+                        <span>Respiratory wellness</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.2s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-person-pregnant fa-2x text-primary mb-4"></i>
+                        <h5>Women's Health</h5>
+                        <span>Care across life stages</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-child fa-2x text-primary mb-4"></i>
+                        <h5>Pediatrics</h5>
+                        <span>Healthy childhood</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-eye fa-2x text-primary mb-4"></i>
+                        <h5>Ophthalmology</h5>
+                        <span>Vision & eye care</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="department-item bg-light border rounded">
+                        <i class="fa-solid fa-leaf fa-2x text-primary mb-4"></i>
+                        <h5>Wellness</h5>
+                        <span>Prevention & lifestyle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Department End -->
+
+
+    <!-- Appointment Start -->
+    <div class="container-fluid appointment bg-dark py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.2s">
+                    <p class="section-label">Appointment</p>
+                    <h2 class="display-5 text-white mb-3">Your next step can start today.</h2>
+                    <p class="text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                    <div class="text-white mt-4">
+                        <p class="mb-2"><i class="fa-solid fa-phone me-2"></i> +01234567890</p>
+                        <p class="mb-2"><i class="fa-solid fa-envelope me-2"></i> info@example.com</p>
+                        <p class="mb-0"><i class="fa-solid fa-location-dot me-2"></i> 123 Street, New York, USA</p>
+                    </div>
+                </div>
+                <div class="col-lg-7 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="appointment-form bg-white rounded p-4 p-md-5">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="name">Full Name *</label>
+                                    <input class="form-control" id="name" type="text">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="email">Email *</label>
+                                    <input class="form-control" id="email" type="email">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="phone">Phone *</label>
+                                    <input class="form-control" id="phone" type="tel">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="department">Department *</label>
+                                    <select class="form-select" id="department">
+                                        <option value="">Choose department</option>
+                                        <option>Primary Care</option>
+                                        <option>Cardiology</option>
+                                        <option>Neurology</option>
+                                        <option>Orthopedics</option>
+                                        <option>Women's Health</option>
+                                        <option>Wellness</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="date">Preferred Date *</label>
+                                    <input class="form-control" id="date" type="date">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="time">Preferred Time *</label>
+                                    <select class="form-select" id="time">
+                                        <option value="">Choose a time</option>
+                                        <option>09:00 AM</option>
+                                        <option>10:30 AM</option>
+                                        <option>12:00 PM</option>
+                                        <option>03:00 PM</option>
+                                        <option>05:00 PM</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="message">Message</label>
+                                    <textarea class="form-control" id="message" rows="4" placeholder="Briefly tell us how we can help."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100" type="submit">Request Appointment <i class="fa-solid fa-calendar-check ms-2"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Appointment End -->
+
+
+    <!-- Doctor Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <p class="section-label">Meet The Doctors</p>
+                <h2 class="display-5 mb-3">Experienced professionals, human approach.</h2>
+                <p class="text-muted mx-auto mb-0" style="max-width: 680px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="doctor-item">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/doctor-1.jpg" alt="Doctor">
+                        </div>
+                        <div class="doctor-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Internal Medicine</p>
+                            <h5>Dr. Sarah Rahman</h5>
+                            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <div class="d-flex align-items-center justify-content-between gap-2">
+                                <a href="#" class="btn btn-primary">Book Visit</a>
+                                <div class="d-flex gap-2">
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="doctor-item">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/doctor-2.jpg" alt="Doctor">
+                        </div>
+                        <div class="doctor-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Cardiology</p>
+                            <h5>Dr. Michael Chen</h5>
+                            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <div class="d-flex align-items-center justify-content-between gap-2">
+                                <a href="#" class="btn btn-primary">Book Visit</a>
+                                <div class="d-flex gap-2">
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="doctor-item">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/doctor-3.jpg" alt="Doctor">
+                        </div>
+                        <div class="doctor-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Women's Health</p>
+                            <h5>Dr. Nadia Karim</h5>
+                            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <div class="d-flex align-items-center justify-content-between gap-2">
+                                <a href="#" class="btn btn-primary">Book Visit</a>
+                                <div class="d-flex gap-2">
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href="#" class="btn btn-outline-primary btn-square"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Doctor End -->
+
+
+    <!-- Feature Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.2s">
+                    <p class="section-label">Why Choose Us</p>
+                    <h2 class="display-5 mb-3">A better healthcare experience, from first visit onward.</h2>
+                    <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit. Sed dignissim tortor quis diam commodo tempor. Mauris sed risus dui. Aliquam id risus velit. Cras non urna nulla. Nulla rutrum neque urna.</p>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0 btn-lg-square bg-primary text-white fw-bold">01</div>
+                        <div class="ms-3">
+                            <h5>Clear communication</h5>
+                            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0 btn-lg-square bg-primary text-white fw-bold">02</div>
+                        <div class="ms-3">
+                            <h5>Coordinated care</h5>
+                            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0 btn-lg-square bg-primary text-white fw-bold">03</div>
+                        <div class="ms-3">
+                            <h5>Prevention first</h5>
+                            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="flex-shrink-0 btn-lg-square bg-primary text-white fw-bold">04</div>
+                        <div class="ms-3">
+                            <h5>Respectful experience</h5>
+                            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <p class="section-label">Testimonials</p>
+                <h2 class="display-5 mb-3">What patients say about their experience.</h2>
+                <p class="text-muted mx-auto mb-0" style="max-width: 680px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide wow fadeIn" data-wow-delay="0.4s" data-bs-ride="carousel" data-bs-interval="6000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="mx-auto text-center" style="max-width: 800px;">
+                        <i class="fa-solid fa-quote-left fa-3x text-primary mb-4"></i>
+                        <blockquote class="fs-3 text-dark">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.”</blockquote>
+                        <img class="rounded mb-3" src="img/testimonial-1.jpg" width="60" height="60" alt="">
+                        <h5>Ayesha M.</h5>
+                        <span>Primary Care Patient</span>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="mx-auto text-center" style="max-width: 800px;">
+                        <i class="fa-solid fa-quote-left fa-3x text-primary mb-4"></i>
+                        <blockquote class="fs-3 text-dark">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.”</blockquote>
+                        <img class="rounded mb-3" src="img/testimonial-2.jpg" width="60" height="60" alt="">
+                        <h5>Ayesha M.</h5>
+                        <span>Primary Care Patient</span>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="mx-auto text-center" style="max-width: 800px;">
+                        <i class="fa-solid fa-quote-left fa-3x text-primary mb-4"></i>
+                        <blockquote class="fs-3 text-dark">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.”</blockquote>
+                        <img class="rounded mb-3" src="img/testimonial-3.jpg" width="60" height="60" alt="">
+                        <h5>Ayesha M.</h5>
+                        <span>Primary Care Patient</span>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="fa fa-arrow-left fa-2x text-primary"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="fa fa-arrow-right fa-2x text-primary"></span>
+            </button>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row align-items-end mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <div class="col-lg-7">
+                    <p class="section-label">Health Journal</p>
+                    <h2 class="display-5 mb-3">Useful insights for everyday wellness.</h2>
+                </div>
+                <div class="col-lg-5 text-lg-end">
+                    <a href="#" class="btn btn-primary">View All Articles</a>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="blog-item h-100">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/blog-1.jpg" alt="">
+                        </div>
+                        <div class="blog-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Wellness | 6 min read</p>
+                            <h5 class="lh-base">Five practical habits that support long-term heart health</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <a href="#" class="fw-bold text-primary">Read Article <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="blog-item h-100">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/blog-2.jpg" alt="">
+                        </div>
+                        <div class="blog-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Nutrition | 5 min read</p>
+                            <h5 class="lh-base">How to build a balanced plate without complicated rules</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <a href="#" class="fw-bold text-primary">Read Article <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item h-100">
+                        <div class="overflow-hidden rounded-top">
+                            <img class="img-fluid w-100" src="img/blog-3.jpg" alt="">
+                        </div>
+                        <div class="blog-body border border-top-0 rounded-bottom">
+                            <p class="small fw-bold text-primary">Lifestyle | 8 min read</p>
+                            <h5 class="lh-base">Why consistent sleep matters more than chasing perfect sleep</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                            <a href="#" class="fw-bold text-primary">Read Article <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+    <!-- Newsletter Start -->
+    <div class="container-fluid bg-light py-5">
+        <div class="container py-5">
+            <div class="newsletter rounded p-4 p-md-5 wow fadeIn" data-wow-delay="0.2s">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay="0.4s">
+                        <p class="section-label">Health Updates</p>
+                        <h2 class="display-5 mb-3">Get practical wellness tips in your inbox.</h2>
+                        <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam.</p>
+                    </div>
+
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                        <form class="row g-2">
+                            <div class="col-sm-8">
+                                <input type="email" class="form-control border-0 py-3" placeholder="Your email address">
+                            </div>
+                            <div class="col-sm-4">
+                                <button class="btn btn-primary w-100 py-3" type="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Newsletter End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row align-items-end g-5 mb-5">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.2s">
+                    <p class="section-label">Contact Us</p>
+                    <h2 class="display-5 mb-3">We'd love to hear from you</h2>
+                    <p class="mb-0">The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <a href="https://htmlcodex.com/contact-form" class="fw-bold">Download Now</a>.</p>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex gap-3">
+                                <div class="btn-lg-square bg-primary text-white">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h6>Phone</h6>
+                                    <span>+012 3456 7890</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex gap-3">
+                                <div class="btn-lg-square bg-primary text-white">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h6>Email</h6>
+                                    <span>info@example.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.4s">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                    <label for="name">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                    <label for="email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                    <label for="subject">Subject</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 200px"></textarea>
+                                    <label for="message">Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary w-100" type="submit">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="h-100" style="min-height: 400px;">
+                        <iframe class="google-map rounded border-0 w-100 h-100"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001156.4288297426!2d-78.01371936852176!3d42.72876761954724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccc4bf0f123a5a9%3A0xddcfc6c1de189567!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sbd!4v1603794290143!5m2!1sen!2sbd"
+                        frameborder="0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer bg-dark pt-5 wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a href="index.html" class="d-flex align-items-center mb-4">
+                        <span class="btn-square bg-primary text-white"><i class="fa-solid fa-heart-pulse"></i></span>
+                        <h5 class="text-white ms-3 mb-0">Medora</h5>
+                    </a>
+                    <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales. Nunc aliquam mauris id diam condimentum hendrerit.</p>
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-square btn-outline-secondary" href=""><i class="fab fa-x-twitter"></i></a>
+                        <a class="btn btn-square btn-outline-secondary" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-secondary" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-outline-secondary" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white mb-4">Company</h5>
+                    <a class="btn btn-link" href="">About Us</a>
+                    <a class="btn btn-link" href="">Our Services</a>
+                    <a class="btn btn-link" href="">Our Doctors</a>
+                    <a class="btn btn-link" href="">Contact Us</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white mb-4">Resources</h5>
+                    <a class="btn btn-link" href="">FAQs</a>
+                    <a class="btn btn-link" href="">Gallery</a>
+                    <a class="btn btn-link" href="">Terms</a>
+                    <a class="btn btn-link" href="">Support</a>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-4">Opening Hours</h5>
+                    <div class="d-flex justify-content-between border-bottom border-secondary py-2">
+                        <span>Mon – Thu</span>
+                        <strong class="text-white">08:00 – 20:00</strong>
+                    </div>
+                    <div class="d-flex justify-content-between border-bottom border-secondary py-2">
+                        <span>Friday</span>
+                        <strong class="text-white">09:00 – 17:00</strong>
+                    </div>
+                    <div class="d-flex justify-content-between py-2">
+                        <span>Saturday</span>
+                        <strong class="text-white">09:00 – 15:00</strong>
+                    </div>
+                    <span class="d-block mt-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed consectetur mollis sodales.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- copyright Start -->
+    <div class="container-fluid copyright border-top bg-dark py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+                    <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                    Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
