@@ -453,6 +453,9 @@ html {
 .fs-14 {
   font-size: 14px;
 }
+.fs-18 {
+  font-size: 18px;
+}
 
 .fs-20 {
   font-size: var(--px-2x);
