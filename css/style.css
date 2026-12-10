@@ -100,6 +100,7 @@ header .burger {
   height: 100dvh;
   background: url(../imgs/carousel-1.jpg) center / cover fixed;
   z-index: 1;
+  transition: background-image 2s;
   &::before {
     content: "";
     position: absolute;
@@ -134,9 +135,10 @@ header .burger {
     justify-content: center;
     align-items: center;
     button {
-      width: 230px;
+      width: 250px;
       margin-left: 0;
     }
   }
 }
 /* end landing */
+

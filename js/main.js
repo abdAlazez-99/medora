@@ -1,3 +1,4 @@
+// header //
 // DOM Elements
 const dropMenue = document.querySelector(".drop-down");
 const clickElement = document.querySelector(".clickaple");
@@ -15,3 +16,17 @@ burgerIcon.onclick = function () {
 };
 // end header
 
+// landing page
+const landingSection = document.querySelector(".landing");
+const imgs = [
+  "imgs/carousel-1.jpg",
+  "imgs/carousel-2.jpg",
+  "imgs/carousel-3.jpg",
+];
+
+setInterval((_) => {
+  let img = Math.floor(Math.random() * imgs.length);
+  landingSection.style.backgroundImage = `url(${imgs[img]})`;
+}, 5000);
+
+// end landing page
