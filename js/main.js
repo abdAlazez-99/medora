@@ -1,5 +1,4 @@
-// header //
-// DOM Elements
+/* header */
 const dropMenue = document.querySelector(".drop-down");
 const clickElement = document.querySelector(".clickaple");
 const nav = document.querySelector("header nav");
@@ -14,9 +13,9 @@ clickElement.onclick = function () {
 burgerIcon.onclick = function () {
   nav.classList.toggle("appear");
 };
-// end header
+/* end header */
 
-// landing page
+/* landing page */
 const landingSection = document.querySelector(".landing");
 const imgs = [
   "imgs/carousel-1.jpg",
@@ -29,4 +28,4 @@ setInterval((_) => {
   landingSection.style.backgroundImage = `url(${imgs[img]})`;
 }, 5000);
 
-// end landing page
+/* end landing page */

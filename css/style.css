@@ -141,4 +141,22 @@ header .burger {
   }
 }
 /* end landing */
-
+/* fluid */
+.fluid article {
+  flex-basis: 250px;
+}
+@media (width < 767px) {
+  .fluid article {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--px-2x);
+    text-align: center;
+    border-bottom: 1px solid #cecdcd;
+    padding-bottom: 20px;
+    i {
+      padding: var(--px-15) var(--px-4x);
+      font-size: var(--px-3x);
+    }
+  }
+}
+/* end fluid */
