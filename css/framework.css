@@ -42,6 +42,10 @@ html {
   align-items: center;
 }
 
+.dir-column {
+  flex-direction: column;
+}
+
 .grow {
   flex-grow: 1;
 }
