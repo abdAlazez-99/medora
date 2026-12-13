@@ -11,6 +11,7 @@
   --c-dark: #0f172a;
   --c-white: #fff;
   --c-grey: #6c757d;
+  --c-light: #f8fafc;
   --input-shadow: #3b82f640 0px 0px 0px 0.25rem;
   --main-border: 1px solid var(--c-grey);
 }
@@ -162,6 +163,7 @@ header .burger {
 /* end fluid */
 .small-title {
   display: block;
+  width: fit-content;
   color: var(--c-primary);
   text-transform: uppercase;
   font-weight: bold;
@@ -191,8 +193,6 @@ header .burger {
   figcaption {
     right: 0;
     bottom: 20px;
-    padding: 20px;
-    border-radius: 10px;
   }
 }
 .about .content {
@@ -217,3 +217,42 @@ header .burger {
     }
   }
 }
+/* end about */
+/* services */
+.services .title {
+  span {
+    margin: auto;
+  }
+  h2 {
+    font-size: clamp(1.875rem, calc(1.534rem + 1.705vw), 2.813rem);
+  }
+  p {
+    max-width: 600px;
+    margin: auto;
+  }
+}
+
+.services article {
+  border: 1px solid #cac7c7;
+  transition:
+    box-shadow 0.3s,
+    background-color 0.3s,
+    transform 0.3s;
+  & > i {
+    background-color: #e3f2fd;
+    width: 50px;
+    height: 50px;
+  }
+  button {
+    border: none;
+    background-color: transparent;
+  }
+
+  &:hover {
+    box-shadow: var(--input-shadow);
+    background-color: var(--light);
+    transform: translateY(-5px);
+    border: none;
+  }
+}
+/* end services */

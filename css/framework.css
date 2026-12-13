@@ -302,7 +302,12 @@ html {
 .mt-20 {
   margin-top: var(--px-2x);
 }
-
+.mt-25 {
+  margin-top: calc(5px + var(--px-2x));
+}
+.mt-30 {
+  margin-top: var(--px-3x);
+}
 .mr-5 {
   margin-right: 5px;
 }
