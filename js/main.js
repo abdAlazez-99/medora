@@ -27,5 +27,21 @@ setInterval((_) => {
   let img = Math.floor(Math.random() * imgs.length);
   landingSection.style.backgroundImage = `url(${imgs[img]})`;
 }, 5000);
-
 /* end landing page */
+
+/* observers */
+const sections = document.querySelectorAll(".obs-section");
+
+const observers = new IntersectionObserver(
+  (entires, obs) => {
+    entires.forEach((el) => {
+      if (!el.isIntersecting) return;
+      el.target.classList.add("show");
+      obs.unobserve(el.target);
+    });
+  },
+  { threshold: 0.3 },
+);
+
+sections.forEach((sec) => observers.observe(sec));
+/* end observers */

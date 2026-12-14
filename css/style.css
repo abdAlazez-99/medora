@@ -27,7 +27,19 @@ h2 {
   font-size: clamp(1.875rem, calc(1.534rem + 1.705vw), 2.813rem);
 }
 
-/* ========= */
+/* observers */
+.obs-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.5s,
+    transform 0.5s;
+  &.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* end observers */
 /* Header */
 header {
   a:first-of-type i {
