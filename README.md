@@ -3,7 +3,7 @@
 A clean, modern, and responsive healthcare landing page built with semantic HTML5, pure CSS3, and vanilla JavaScript. Designed for medical clinics, hospitals, and healthcare providers to present departments, medical staff, blog articles, and appointment booking with a calm, trustworthy visual identity.
 
 <p align="center">
-  <img src="img/about.jpg" alt="Medora Healthcare Website Preview" width="100%">
+  <img src="imgs/carousel-1.jpg" alt="Medora Healthcare Website Preview" width="100%">
 </p>
 
 ## ✨ Features
