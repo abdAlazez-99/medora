@@ -397,3 +397,27 @@ header .burger {
   }
 }
 /* end meeting */
+/* features */
+.features :where(.title, .content) {
+  flex-basis: 550px;
+}
+
+.features .title span {
+  margin-left: 0
+}
+
+.features .content li {
+  counter-increment: parent;
+  padding-left: 60px;
+  &::before {
+    content: "0" counter(parent);
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: var(--c-primary);
+    color: var(--c-white);
+    padding: 12px 14px;
+    border-radius: 6px;
+  }
+}
+/* end features */
